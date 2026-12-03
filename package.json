@@ -1,0 +1,19 @@
+{
+  "name": "karobar-link-work-2",
+  "private": true,
+  "version": "1.0.0",
+  "description": "KarobarLink landing page — nationwide home-services and skilled-workforce marketplace.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "@fontsource-variable/plus-jakarta-sans": "^5.1.0"
+  }
+}
